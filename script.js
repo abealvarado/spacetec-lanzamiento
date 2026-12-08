@@ -11,7 +11,7 @@ const TEAM_PROFILES = [
     "name": "Marco Francisco Martínez Diarte",
     "career": "Ingeniería en Nanotecnología y Materiales",
     "number": "01",
-    "bio": "Desarrollo del proyecto de ingeniería aeroespacial."
+    "bio": "Responsable de la simulación de flujo en SolidWorks Flow Simulation y de la modelación del vuelo en MATLAB."
   },
   {
     "name": "Sofía Mendoza Lagunas",
