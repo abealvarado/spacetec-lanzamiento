@@ -283,3 +283,5 @@ h1,h2,h3,.stats strong,.closed-clock b{font-family:"Open Sans Condensed",Arial,s
 .group-cover figcaption{padding:.85rem 1rem}.campaign-photos img{max-height:620px;object-fit:contain}
 .evidence video{display:block;width:100%;height:320px;background:#0a1c32;border-radius:6px}
 .closed-clock{display:inline-grid;gap:.35rem;background:#0a2344;color:white;border-radius:10px;padding:1rem 1.4rem}.closed-clock b{font-size:1.65rem;color:#f6c54a}
+
+.fotos-diseno img{max-height:510px;object-fit:contain}.fotos-diseno:has(figure:only-child){grid-template-columns:minmax(0,570px)}

@@ -35,7 +35,7 @@ const TEAM_PROFILES = [
     "name": "Abraham Jaim Alvarado Estrada",
     "career": "Ingeniería Industrial y de Sistemas",
     "number": "05",
-    "bio": "Diseño de piezas en SolidWorks, simulación y experimentación."
+    "bio": "Diseñó piezas en SolidWorks, participó en las simulaciones y las pruebas, y fue responsable del sistema de recuperación."
   }
 ];
 
