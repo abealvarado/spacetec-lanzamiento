@@ -239,3 +239,39 @@ body.modal-open{overflow:hidden}
 }
 .site-audio:focus-visible{outline:2px solid white;outline-offset:3px}
 .site-audio[aria-pressed="true"]{background:#0751b5}
+
+/* Bitácora del vuelo */
+.journal{padding:clamp(48px,7vw,90px) 0;color:var(--navy);background:#fff;scroll-margin-top:75px}
+.journal:nth-of-type(even){background:#f2f5f8}
+.journal h2{font-size:clamp(30px,4.5vw,58px);letter-spacing:-.045em;line-height:1.06;margin:0 0 25px;max-width:21ch}
+.journal h3{font-size:clamp(19px,2.2vw,28px);line-height:1.2;margin:22px 0 10px}
+.journal p,.route p{line-height:1.7;max-width:80ch;color:#34475c}
+.journal .intro{font-size:clamp(18px,2vw,24px);max-width:69ch}
+.journal a{color:#0c4a81;text-decoration:underline;text-underline-offset:.2em}
+.entries,.route,.plates,.spread,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:28px 0}
+.entries article,.route li{border-top:2px solid #c7d0da;padding:6px 0}
+.route{list-style:decimal-leading-zero;padding-left:2.4em;column-gap:4em}
+.route li::marker{color:#855900;font-weight:bold}
+.route strong{display:block;margin-top:12px;font-size:19px}
+.route p{margin-top:6px}
+.spread{align-items:center}
+.plates figure,.spread figure{margin:0;padding:14px;background:white;border:1px solid #c9d3df;border-radius:12px}
+.journal figure img{display:block;width:100%;height:auto}
+.journal figcaption{padding:14px 3px 3px;line-height:1.5;font-size:15px}
+.journal figcaption strong{display:block;font-size:19px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#526378;border-radius:12px;overflow:hidden}
+.stats>div{background:var(--navy);color:white;padding:clamp(16px,3vw,38px)}
+.stats small{display:block;font-weight:bold}.stats strong{display:block;font-size:clamp(30px,4vw,52px);color:#ffda71;margin-top:9px}
+.bars{max-width:700px}.bars label{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.track{background:#dce4ed;border-radius:6px;margin:6px 0 16px;height:12px;overflow:hidden}
+.track i{display:block;background:#3d6c95;height:100%}.bars>div:last-child i{background:#a26a06}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 26px}.journal .actions a{display:inline-block;border:1px solid #9baabb;border-radius:7px;padding:12px 15px;text-decoration:none;font-weight:700}
+.actions a:hover,.actions a:focus-visible{background:#e7edf3}
+.hero-rocket img{background:#fff;border-radius:5px;padding:5px 8px}
+.photo-wrap:has(.monogram){height:100px;background:#e4ebf3;display:grid;place-items:center}
+.monogram{font-size:32px;font-weight:800;color:#345777}
+.profile-dialog:not(:has(.profile-dialog-photo)){display:block;max-width:570px}
+.reveal{opacity:1;transform:none}
+@media(max-width:720px){.entries,.route,.spread,.plates,.stats{grid-template-columns:1fr}.stats>div{display:flex;align-items:center;justify-content:space-between;gap:12px}.stats strong{margin:0}.journal{scroll-margin-top:64px}.footer-inner{padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.photo-wrap .monogram{position:static;background:transparent;width:auto;height:auto;font-size:32px;letter-spacing:.025em}
